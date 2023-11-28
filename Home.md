@@ -1,3 +1,8 @@
+<figure>
+<img src="D1866ae5c69642fc2e9e0f3faa46bbeaeb558952_(1).png" title="D1866ae5c69642fc2e9e0f3faa46bbeaeb558952_(1).png" />
+<figcaption>D1866ae5c69642fc2e9e0f3faa46bbeaeb558952_(1).png</figcaption>
+</figure>
+
 # Welcome to the OCP Future Technologies Initiative WIKI!
 
 The OCP Future Technologies Initiative is a formal project within the Foundation whose mission is to build a future-focused Community within OCP to serve as forward-looking funnel for ideas and technologies three-to-five years into the future.
@@ -17,7 +22,7 @@ At the end of 2020, the Symposium and Foundation leaders decided it was time to 
 The Future Technologies Initiative will focus on specific technical areas, in alignment with the OCP Foundation Incubation Committee leaders in their Technology Roadmap. They will be:
 
 * Cloud Service Model [Wiki](https://www.opencompute.org/wiki/OCP_Future_Technologies_Initiative/Cloud_Service_Model) | [Mailing List](https://ocp-all.groups.io/g/Cloud-Service-Model)
-* AI HW-SW Design Collaboration [Wiki](https://www.opencompute.org/wiki/OCP_Future_Technologies_Initiative/AI_HW_SW_Design_Collaboration) | []Mailing List](https://ocp-all.groups.io/g/AI-HW-SW-CoDesign)
+* AI HW-SW Design Collaboration [Wiki](https://www.opencompute.org/wiki/OCP_Future_Technologies_Initiative/AI_HW_SW_Design_Collaboration) | [Mailing List](https://ocp-all.groups.io/g/AI-HW-SW-CoDesign)
 
 Each focus area will be led by an industry veteran; Manoj Wadekar, Storage Hardware Architect at Facebook will lead the Software Defined Memory group and Murugasamy (Sammy) Nachimuthu, a lead cloud solutions architect and Sr. Principal Engineer at Intel Corporation, will lead the Cloud Service Model group. There is a search underway for a leader of the AI HW-SW Co-Design group. 
 
