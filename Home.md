@@ -1,8 +1,3 @@
-<figure>
-<img src="D1866ae5c69642fc2e9e0f3faa46bbeaeb558952_(1).png" title="D1866ae5c69642fc2e9e0f3faa46bbeaeb558952_(1).png" />
-<figcaption>D1866ae5c69642fc2e9e0f3faa46bbeaeb558952_(1).png</figcaption>
-</figure>
-
 # Welcome to the OCP Future Technologies Initiative WIKI!
 
 The OCP Future Technologies Initiative is a formal project within the Foundation whose mission is to build a future-focused Community within OCP to serve as forward-looking funnel for ideas and technologies three-to-five years into the future.
