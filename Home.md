@@ -31,7 +31,7 @@ There are several ways to get involved in the OCP Future Technologies Initiative
 * [FTI LinkedIn Group](https://www.linkedin.com/groups/12464540/)
 
 Join the mailing list of each workstream:
-* [Software Defined Memory](https://ocp-all.groups.io/g/Software-Defined-Memory)
+* [Software Defined Memory](https://github.com/opencomputeproject/OCP-FTI-SDM-Software_Defined_Memory/wiki)
 * [Cloud Service Model](https://ocp-all.groups.io/g/Cloud-Service-Model)
 * [AI HW-SW Design Collaboration](https://ocp-all.groups.io/g/AI-HW-SW-CoDesign)
 
