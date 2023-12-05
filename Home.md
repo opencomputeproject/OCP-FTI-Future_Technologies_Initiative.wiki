@@ -19,7 +19,6 @@ At the end of 2020, the Symposium and Foundation leaders decided it was time to 
 The Future Technologies Initiative will focus on specific technical areas, in alignment with the OCP Foundation Incubation Committee leaders in their Technology Roadmap. They will be:
 
 * AI HW-SW Design Collaboration - [Wiki](https://github.com/opencomputeproject/OCP-FTI-AI_HW_SW_Design_Collaboration/wiki)
-* Cloud Service Model - [Wiki](https://www.opencompute.org/wiki/OCP_Future_Technologies_Initiative/Cloud_Service_Model)
 * Software Defined Memory - [WIKI](https://github.com/opencomputeproject/OCP-FTI-SDM-Software_Defined_Memory/wiki)
 
 
@@ -34,7 +33,6 @@ There are several ways to get involved in the OCP Future Technologies Initiative
 
 Join the mailing list of each workstream:
 * [AI HW-SW Design Collaboration](https://ocp-all.groups.io/g/AI-HW-SW-CoDesign)
-* [Cloud Service Model](https://ocp-all.groups.io/g/Cloud-Service-Model)
 * [Software Defined Memory](https://ocp-all.groups.io/g/Software-Defined-Memory)
 
 Connect with the FTI team and the community, give advice and contribute:
