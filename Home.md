@@ -20,7 +20,7 @@ The Future Technologies Initiative will focus on specific technical areas, in al
 
 * AI HW-SW Design Collaboration - [Wiki](https://github.com/opencomputeproject/OCP-FTI-AI_HW_SW_Design_Collaboration/wiki)
 * Software Defined Memory - [WIKI](https://github.com/opencomputeproject/OCP-FTI-SDM-Software_Defined_Memory/wiki)
-
+* Short Reach Optical Interconnect - [WIKI](https://github.com/opencomputeproject/OCP-FTI-SROI-Short_Reach_Optical_Interconnect/wiki)
 
 Each focus area will be led by an industry veteran; Manoj Wadekar, Storage Hardware Architect at Facebook will lead the Software Defined Memory group and Murugasamy (Sammy) Nachimuthu, a lead cloud solutions architect and Sr. Principal Engineer at Intel Corporation, will lead the Cloud Service Model group. There is a search underway for a leader of the AI HW-SW Co-Design group. 
 
